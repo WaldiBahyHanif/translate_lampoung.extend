@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Aksara Lampung Tooltip",
+  "version": "0.1.0",
+  "description": "Blok kata di halaman untuk melihat padanannya dalam bahasa Lampung dan aksaranya.",
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["kamus-data.js", "font-data.js", "content.js"],
+      "css": ["tooltip.css"]
+    }
+  ]
+}
